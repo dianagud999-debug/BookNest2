@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794687175021",
+    "project_id": "booknest-58010",
+    "storage_bucket": "booknest-58010.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794687175021:android:e729cce575cb94f3c8c264",
+        "android_client_info": {
+          "package_name": "com.booknest.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClIItYnZ6A-TSdt_8hYM-vgwGLpdH63P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
